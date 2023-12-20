@@ -1,0 +1,1 @@
+This is the Pyrr wiki, home of the high-level design/direction documentation.
