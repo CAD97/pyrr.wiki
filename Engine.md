@@ -1,6 +1,6 @@
 Pyrr Engine is a game engine/runtime which is made extensible by [Waist](./Waist) and the [WebAssembly Component Model](https://component-model.bytecodealliance.org/).
 
-- Issue label: <kbd>Where: Engine</kbd>https://github.com/CAD97/pyrr/labels/Where%3A%20Engine</kbd>
+- Issue label: [<kbd>Where: Engine</kbd>](https://github.com/CAD97/pyrr/labels/Where%3A%20Engine</kbd>)
 
 # Overview
 
