@@ -139,9 +139,9 @@ The initial considered idea is that we recognize a special "upcast" shape like:
 
 ```wit
 resource actor {
-    /// alias-as: [cast.up]actor.as.entity
+    /// alias-as: %[cast.up]actor.as.entity
     into-super: static func(actor) -> entity;
-    /// alias-as: [cast.up]actor.as.entity.borrow
+    /// alias-as: %[cast.up]actor.as.entity.borrow
     super: func() -> borrow<entity>;
 }
 ```
