@@ -133,4 +133,17 @@ Note that this illustrates how `alias-as` is allowed within `resource`, and that
 
 ## Resource inheritance
 
-(todo)
+The wasm component model has a concept of subtyping for resources. In the MVP, this is limited to `(type (sub resource))` and *cannot* be applied to user defined types yet. We want a way to shim this for Waist, but the exact mechanism is not yet decided.
+
+The initial considered idea is that we recognize a special "upcast" shape like:
+
+```wit
+resource actor {
+    /// alias-as: [cast.up]actor.as.entity
+    into-super: static func(actor) -> entity;
+    /// alias-as: [cast.up]actor.as.entity.borrow
+    super: func() -> borrow<entity>;
+}
+```
+
+Waist would then codegen the upcast function as a transmute, with Pyrr ensuring that the `(rep i32)` value can be validly used for exactly one entity cast to any of its implemented inheritance chain. This is the part with the most design uncertainty.
