@@ -146,4 +146,4 @@ resource actor {
 }
 ```
 
-Waist would then codegen the upcast function as a transmute, with Pyrr ensuring that the `(rep i32)` value can be validly used for exactly one entity cast to any of its implemented inheritance chain. This is the part with the most design uncertainty.
+Waist would then codegen the upcast function as a transmute, with Pyrr ensuring that the `(rep i32)` value can be validly used for exactly one entity cast to any of its implemented inheritance chain. This is the part with the most design uncertainty. This version allows upcasts to be free, but an alternative design places the annotation on the `resource` and imports the upcast implementation from the host into the guest component.
